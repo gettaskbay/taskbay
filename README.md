@@ -1,10 +1,11 @@
 <div align="center">
   <img src="assets/icon.png" alt="TaskBay icon" width="88" height="88">
-  <h1>TaskBay</h1>
-  <p><strong>Modern, native macOS taskbar</strong></p>
+  <h1>TaskBay — Native macOS Taskbar</h1>
+  <p><strong>A Windows-style taskbar and Dock alternative built natively for macOS</strong></p>
   <p>
     <a href="https://gettaskbay.com">Website</a> ·
     <a href="https://github.com/gettaskbay/taskbay/releases">Releases</a> ·
+    <a href="https://github.com/gettaskbay/taskbay/discussions/categories/announcements">Announcements</a> ·
     <a href="https://gettaskbay.com/feedback?type=feature">Feature Request</a> ·
     <a href="https://gettaskbay.com/feedback?type=issue">Report an Issue</a> ·
     <a href="https://gettaskbay.com/faq">FAQ</a> ·
@@ -17,14 +18,18 @@
 
 ![TaskBay live window previews and grouped taskbar](assets/previews.jpg)
 
+TaskBay gives your Mac a customizable taskbar on any screen edge — combining per-window buttons, pinned apps and groups, live thumbnail previews, a built-in Start app launcher, an `⌥Tab` visual window switcher, anywhere window move &amp; resize, and system tray flyouts for calendar, media, Wi-Fi, sound, battery, and Trash.
+
 ---
 
 ## Highlights
 
-- **Per-window taskbar buttons:** Give every open window its own button alongside pinned apps, grouped stacks, and recent-document jump lists.
-- **Live previews and Peek:** Hover any taskbar button for live thumbnail previews with quick Minimize, Close, and Quit actions, or keep a live window floating on top.
-- **Visual window switcher:** Replace standard `⌘-Tab` switching with a keyboard-driven Cover Flow and desktop Spaces switcher.
-- **System tray and interactive flyouts:** Access calendar events, multi-session media controls, Wi-Fi networks, Bluetooth battery levels, volume, and Trash status directly from the taskbar.
+- **Per-window taskbar buttons:** Give every open window its own button alongside pinned apps, grouped stacks, resizable spacers, and recent-document jump lists.
+- **Start launcher &amp; quick links:** Open installed apps and launch grouped app sets directly from the Start menu or taskbar.
+- **Live previews and Peek:** Hover any taskbar button for live thumbnail previews with quick Minimize, Close, and Quit actions, peek a window in place, or keep a window floating on top.
+- **Visual window switcher:** Press `⌥Tab` (or any custom shortcut) to cycle open windows with Cover Flow, thumbnail cards, or icon tiles alongside desktop Spaces.
+- **Move &amp; resize anywhere:** Hold a modifier key to drag or right-drag to resize any window without hunting for narrow title bars, or drag to the top edge to maximize clear of the taskbar.
+- **System tray and interactive flyouts:** Access calendar events, multi-session media controls, Wi-Fi networks, Bluetooth battery levels, volume, Energy Mode, and Trash status directly from the taskbar.
 - **Flexible edges and styling:** Place TaskBay on the bottom, top, left, or right edge of one display or all displays, with auto-hide, multi-row scaling, and frosted glass presets.
 
 ---
@@ -69,5 +74,6 @@ TaskBay inspects your Mac locally and makes no analytics or tracking connections
 
 - **Licence:** 14-day free trial with full features, no card required; **$15 one-time** purchase for up to 3 Macs with all updates included. See [Terms &amp; Licence](https://gettaskbay.com/terms).
 - **Privacy:** Zero telemetry or accounts. Full details in the [Privacy Policy](https://gettaskbay.com/privacy) and [FAQ](https://gettaskbay.com/faq).
+- **Release Announcements:** Follow updates and join release threads in [GitHub Announcements](https://github.com/gettaskbay/taskbay/discussions/categories/announcements).
 - **Feedback:** [Request a feature](https://gettaskbay.com/feedback?type=feature) or [Report an issue](https://gettaskbay.com/feedback?type=issue) on the Feedback board (no account needed).
 - **Support:** [gettaskbay.com/support](https://gettaskbay.com/support) or [support@gettaskbay.com](mailto:support@gettaskbay.com)
