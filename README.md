@@ -4,6 +4,8 @@
   <p><strong>A Windows-style taskbar and Dock alternative built natively for macOS</strong></p>
   <p>
     <a href="https://gettaskbay.com">Website</a> ·
+    <a href="https://www.youtube.com/watch?v=jiVTAIdNpbQ">4K Demo Video</a> ·
+    <a href="https://gettaskbay.com/changelog">Changelog</a> ·
     <a href="https://github.com/gettaskbay/taskbay/releases">Releases</a> ·
     <a href="https://github.com/gettaskbay/taskbay/discussions/categories/announcements">Announcements</a> ·
     <a href="https://gettaskbay.com/feedback?type=feature">Feature Request</a> ·
@@ -31,6 +33,17 @@ TaskBay gives your Mac a customizable taskbar on any screen edge — combining p
 - **Move &amp; resize anywhere:** Hold a modifier key to drag or right-drag to resize any window without hunting for narrow title bars, or drag to the top edge to maximize clear of the taskbar.
 - **System tray and interactive flyouts:** Access calendar events, multi-session media controls, Wi-Fi networks, Bluetooth battery levels, volume, Energy Mode, and Trash status directly from the taskbar.
 - **Flexible edges and styling:** Place TaskBay on the bottom, top, left, or right edge of one display or all displays, with auto-hide, multi-row scaling, and frosted glass presets.
+
+---
+
+## 4K Demo Video
+
+<div align="center">
+  <a href="https://www.youtube.com/watch?v=jiVTAIdNpbQ">
+    <img src="https://img.youtube.com/vi/jiVTAIdNpbQ/maxresdefault.jpg" alt="Watch the 2-minute 4K TaskBay demo on YouTube" width="760">
+  </a>
+  <p><sub><a href="https://www.youtube.com/watch?v=jiVTAIdNpbQ">Watch on YouTube (4K 60fps)</a> — Live previews, multi-monitor taskbars, Window &amp; Spaces switcher, custom right-click menus, and system tray flyouts.</sub></p>
+</div>
 
 ---
 
