@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="TaskBay icon" width="88" height="88">
+  <img src="assets/icon.png?v=2" alt="TaskBay icon" width="88" height="88">
   <h1>TaskBay — Native macOS Taskbar</h1>
   <p><strong>A Windows-style taskbar and Dock alternative built natively for macOS</strong></p>
   <p>
