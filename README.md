@@ -85,7 +85,8 @@ TaskBay inspects your Mac locally and makes no analytics or tracking connections
 
 ## Licence, Privacy &amp; Feedback
 
-- **Licence:** 14-day free trial with full features, no card required; **$15 one-time** purchase for up to 3 Macs with all updates included. See [Terms &amp; Licence](https://gettaskbay.com/terms).
+- **Licence:** 14-day free trial with full features, no card required; **one-time licence** for up to 3 Macs with all updates included ([see pricing](https://gettaskbay.com/#pricing) &amp; [Terms](https://gettaskbay.com/terms)).
+- **Guides &amp; Comparisons:** Read [macOS Taskbar &amp; Dock Guides](https://gettaskbay.com/guides/) and the [full feature comparison](https://gettaskbay.com/compare).
 - **Privacy:** Zero telemetry or accounts. Full details in the [Privacy Policy](https://gettaskbay.com/privacy) and [FAQ](https://gettaskbay.com/faq).
 - **Release Announcements:** Follow updates and join release threads in [GitHub Announcements](https://github.com/gettaskbay/taskbay/discussions/categories/announcements).
 - **Feedback:** [Request a feature](https://gettaskbay.com/feedback?type=feature) or [Report an issue](https://gettaskbay.com/feedback?type=issue) on the Feedback board (no account needed).
